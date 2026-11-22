@@ -1,35 +1,40 @@
 import SkillCard from "@/components/SkillCard";
+import Link from "next/link";
 
+const skills = [
+  { nama: "HTML", level: "Menengah" },
+  { nama: "CSS", level: "Menengah" },
+  { nama: "JavaScript", level: "Dasar" },
+  { nama: "Git dan GitHub", level: "Dasar" },
+  { nama: "Next.js", level: "Dasar" },
+  { nama: "Desain Canva", level: "Mahir" },
+];
 export default function Keahlian() {
-  const skills = [
-    { nama: "HTML", level: "Menengah" },
-    { nama: "CSS", level: "Menengah" },
-    { nama: "JavaScript", level: "Dasar" },
-    { nama: "Git dan GitHub", level: "Dasar" },
-    { nama: "Next.js", level: "Dasar" },
-    { nama: "Desain Canva", level: "Mahir" },
-  ];
-
   return (
-    <main className="mx-auto min-h-screen max-w-6xl px-4 py-10">
-      <h1 className="mb-3 text-3xl font-bold text-utama dark:text-gray-100 md:text-4xl">
+    <main className="mx-auto w-full max-w-5xl px-4 py-10">
+      <h1 className="mt-8 mb-4 text-3xl font-bold text-primary md:text-4xl">
         Keahlian Saya
       </h1>
 
-      <p className="mb-10 text-gray-600 dark:text-gray-400">
+      <p className="mb-10 text-muted-foreground">
         Berikut beberapa keahlian yang saya pelajari selama belajar
         di bidang teknologi dan desain.
       </p>
 
-      <section className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {skills.map((skill, index) => (
-          <SkillCard
-            key={index}
-            nama={skill.nama}
-            level={skill.level}
-          />
+
+      <div className="grid gap-4 md:grid-cols-3">
+        {skills.map ((skill) =>(
+          <SkillCard key={skill.nama} nama={skill.nama}
+            level={skill.level} />
         ))}
-      </section>
+      </div>
+      <div className="mt-8">
+        <Link className="text-lg font-semibold mt-6 text-black border border-gray-300 dark:border-gray-600 dark:border-gray-600 rounded-3xl bg-gray-300"
+          href="/"
+            >
+            ← Kembali ke beranda
+        </Link>
+      </div>      
     </main>
   );
 }

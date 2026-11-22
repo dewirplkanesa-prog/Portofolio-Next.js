@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { Button } from "./ui/button";
 
 const kelasInput = "mt-1 w-full rounded-lg border border-gray-300 bg-white p-2 text-gray-800 dark:border-gray-600 dark:bg-gray-800 dark:text-white";
 const kelasError = "mt-1 text-sm text-red-600 dark:text-red-400"
@@ -133,10 +134,11 @@ return (
                 )}
         </div>
 
-        <button
-        type="submit"
-        className="rounded-lg bg-aksen px-5 py-2 font-semibold text-white">kirim pesan
-        </button>
+        <Button
+            type="submit"
+            size="lg"
+            >kirim pesan
+        </Button>
 
         {berhasil && (
             <p className="text-sm font-semibold text-green-600 dark:green-400">

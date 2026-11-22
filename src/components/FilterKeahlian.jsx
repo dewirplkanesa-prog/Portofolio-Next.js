@@ -38,10 +38,8 @@ export default function FilterKeahlian({ skills }) {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         {filteredSkills.map((skill) => (
           <SkillCard 
-            key={skill.nama} 
-            skill={skill} 
-            nama={skill.nama || skill.name} 
-            name={skill.nama || skill.name}
+            key={skill.id} 
+            nama={skill.nama} 
             level={skill.level} 
           />
         ))}

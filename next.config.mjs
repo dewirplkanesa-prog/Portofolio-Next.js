@@ -1,5 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  images: {
+    remotePatterns:[
+      {
+      protocol: "https",
+      hostname:"xpclafjglleojkhndbtu.supabase.co",
+    },],
+  },
   /* config options here */
   experimental: {
     agentFeedback: true,
@@ -16,5 +23,4 @@ const nextConfig = {
     },
   },
 };
-
 export default nextConfig;
