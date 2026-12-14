@@ -7,8 +7,8 @@ import TombolTema from "./TombolTema";
 const menu = [
   { href: "/", label: "Beranda" },
   { href: "/tentang", label: "Tentang" },
-  { href: "/keahlian", label: "Keahlian" },
   { href: "/proyek", label: "Proyek" },
+  { href: "/buku-tamu", label: "Buku Tamu"},
   { href: "/kontak", label: "Kontak" },
 ];
 
