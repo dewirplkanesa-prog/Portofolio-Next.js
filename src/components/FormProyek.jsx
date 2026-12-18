@@ -18,7 +18,7 @@ export default function FormProyek({ aksi, proyek, teksTombol }) {
             </div>
 
             <div className="space-y-2">
-                <Label htmlFor="slug">Slug</Label>
+                <Label htmlFor="slug">Slug (alamat halaman detail)</Label>
                 <Input id="slug" name="slug" defaultValue={state.proyek.slug}/>
             </div>
 
@@ -40,7 +40,7 @@ export default function FormProyek({ aksi, proyek, teksTombol }) {
             </div>
 
             <div className="space-y-2">
-                <Label htmlFor="fitur">Yang saya pelajari(satu baris satu poin)</Label>
+                <Label htmlFor="fitur">Yang saya pelajari (satu baris satu poin)</Label>
                 <Textarea id="fitur" name="fitur" defaultValue={state.proyek.fitur.join("\n")} rows={3}></Textarea>
             </div>
 
